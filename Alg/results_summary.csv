@@ -1,0 +1,8 @@
+model,task,metric,test_score,cv_mean,cv_std,cv_folds,n_train,n_test,provenance
+logistic_regression_graph,primary_fuel_14class,accuracy,0.7058,0.7099,0.0062,5,26717,6680,"Phase 12 final run (final/72-final.ipynb, executed 9 Dec 2026; values identical to the corrected run)"
+hgb_tabular,primary_fuel_14class,accuracy,0.9316,0.9335,0.0072,5,26717,6680,"Phase 12 final run (final/72-final.ipynb, executed 9 Dec 2026; values identical to the corrected run)"
+hgb_graph_augmented,primary_fuel_14class,accuracy,0.9259,0.9253,0.0055,5,26717,6680,"Phase 12 final run (final/72-final.ipynb, executed 9 Dec 2026; values identical to the corrected run)"
+hgb_graph_augmented,renewable_vs_nonrenewable_binary,accuracy,0.982,0.9837,0.0021,5,26717,6680,"Phase 12 final run (final/72-final.ipynb, executed 9 Dec 2026; values identical to the corrected run)"
+hgb_tabular,capacity_factor_regression,r2,0.5362,0.5427,0.0134,5,26717,6680,"Phase 12 final run (final/72-final.ipynb, executed 9 Dec 2026; values identical to the corrected run)"
+rgcn_message_passing,owned_by_link_prediction,hits_at_10,0.1449,,,0,26717,4036,"Phase 12 final run (final/72-final.ipynb, executed 9 Dec 2026; values identical to the corrected run)"
+rgcn_message_passing,owned_by_link_prediction_evaluable_subset,hits_at_10,0.2434,,,0,26717,2403,"Phase 12 final run (final/72-final.ipynb, executed 9 Dec 2026; values identical to the corrected run)"

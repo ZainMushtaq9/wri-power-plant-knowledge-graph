@@ -1,0 +1,114 @@
+{
+  "method": "tabular HGB, same pipeline as final notebook (features logcap/age/cf2017/lat/lon + train-only country_code; HGB random_state=42, max_iter=150); GroupShuffleSplit test_size=0.2 random_state=42; CV GroupKFold 5-fold, sample std ddof=1",
+  "random_split_reference": {
+    "test_accuracy": 0.9316,
+    "cv_mean": 0.9335,
+    "cv_std_ddof1": 0.0072,
+    "n_train": 26717,
+    "n_test": 6680
+  },
+  "country_grouped": {
+    "train_n": 29621,
+    "test_n": 3776,
+    "train_countries": 128,
+    "test_countries": 32,
+    "shared_countries": 0,
+    "test_countries_unseen_in_train": 32,
+    "train_owners": 9114,
+    "test_owners": 580,
+    "shared_owners": 9,
+    "fuels_missing_from_train": [],
+    "fuels_missing_from_test": [
+      "Biomass",
+      "Cogeneration",
+      "Petcoke",
+      "Storage"
+    ],
+    "train_country_codes": 128,
+    "test_accuracy": 0.4198,
+    "cv_folds": [
+      0.5109,
+      0.5171,
+      0.665,
+      0.5949,
+      0.4506
+    ],
+    "cv_mean": 0.5477,
+    "cv_std_ddof1": 0.0832,
+    "test_delta_vs_random_split": -0.5118,
+    "cv_delta_vs_random_split": -0.3858
+  },
+  "owner_grouped": {
+    "train_n": 26559,
+    "test_n": 6838,
+    "train_countries": 155,
+    "test_countries": 128,
+    "shared_countries": 123,
+    "test_countries_unseen_in_train": 5,
+    "train_owners": 7747,
+    "test_owners": 1938,
+    "shared_owners": 0,
+    "fuels_missing_from_train": [],
+    "fuels_missing_from_test": [
+      "Petcoke"
+    ],
+    "train_country_codes": 155,
+    "test_accuracy": 0.9213,
+    "cv_folds": [
+      0.9099,
+      0.937,
+      0.9124,
+      0.9349,
+      0.9274
+    ],
+    "cv_mean": 0.9243,
+    "cv_std_ddof1": 0.0126,
+    "test_delta_vs_random_split": -0.0103,
+    "cv_delta_vs_random_split": -0.0092
+  },
+  "elapsed_seconds": 26.0,
+  "verdict": "Generalisation beyond the random split does NOT hold at the random-split level: both grouped arms score materially below 0.9316 (see deltas above). The country-grouped arm is the stricter test (whole countries unseen, country feature unusable on test); the owner-grouped arm tests owner novelty.",
+  "test_set_baselines": {
+    "country_grouped": {
+      "test_n": 3776,
+      "test_fuel_shares": {
+        "Hydro": 0.3819,
+        "Wind": 0.2007,
+        "Oil": 0.1854,
+        "Solar": 0.1038,
+        "Gas": 0.093,
+        "Coal": 0.0233,
+        "Nuclear": 0.0053,
+        "Waste": 0.0042,
+        "Geothermal": 0.0016,
+        "Other": 0.0008
+      },
+      "global_majority_test_acc": 0.3819,
+      "global_majority_fuel": "Hydro",
+      "train_majority_fuel": "Solar",
+      "test_solar_share": 0.1038
+    },
+    "owner_grouped": {
+      "test_n": 6838,
+      "test_fuel_shares": {
+        "Solar": 0.3239,
+        "Hydro": 0.2042,
+        "Wind": 0.1619,
+        "Gas": 0.1217,
+        "Oil": 0.07,
+        "Coal": 0.0664,
+        "Waste": 0.0331,
+        "Geothermal": 0.0048,
+        "Nuclear": 0.0044,
+        "Biomass": 0.0042,
+        "Storage": 0.0023,
+        "Other": 0.0018,
+        "Cogeneration": 0.0013
+      },
+      "global_majority_test_acc": 0.3239,
+      "global_majority_fuel": "Solar",
+      "train_majority_fuel": "Solar",
+      "test_solar_share": 0.3239
+    }
+  }
+}
