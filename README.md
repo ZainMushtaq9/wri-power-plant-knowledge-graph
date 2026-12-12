@@ -102,3 +102,9 @@ Three simulated reviewers, consolidated verdict **MAJOR REVISION** — R1 Method
 1. Original data and notebooks are under `~/workspace/kaggle-original/72-wri-power-plant-kg/` (27 files pre-run / 28 post-run) — never modified; pre/post-run md5 identical — see `phase12_verification_log.md` and `Verification_Checklist.md` §5.
 2. Open `72-final.ipynb` and run all cells in a clean kernel (`~/workspace/venv_nb/bin/python`: Python 3.12.3, pandas 3.1.1, NumPy 2.5.5, scikit-learn 1.9.1, SciPy 1.18.1, torch 2.15.0+cpu, nbclient 0.11.0; ~1.5 min on the audit machine, delivered run 90.8 s). The notebook reads the original data read-only (via a `data/` symlink in the run directory) and writes only into its own run directory.
 3. The paper is generated from `working/72/final/build_paper72.py` (python-docx + WeasyPrint 70.0) from `REPORT-corrected.md` + the executed final notebook; the DOCX/PDF in this folder are the Phase 22 outputs, not re-rendered here.
+
+---
+
+**Author:** Muhammad Zain Mushtaq — AI/ML Engineer & Data Scientist, Multan, Pakistan
+
+**Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
